@@ -3,6 +3,35 @@ Below you can find my constantly updated weekly log
 
 # Weekly log
 
+## Week 4/5 - Finishing up 🔍
+
+_Goal: Fixing the last things before deadline._
+
+### How it went
+
+- [x] Changed repo name to Gifinder (instead of the forked name)
+- [x] Removed empty and/or unnecessary files
+- [x] Improved file structure
+- [x] Improved indentation 
+- [x] Split home & detail page in to separate elements in separate files
+- [x] Show more content on detail page
+- [x] Improved router by removing inconsistency (fetch inside router 😳)
+- [x] Improved general styling 
+- [x] Added footer to home & detail page 
+- [x] Added back button to detail page 
+- [x] Added loading state to home page 
+- [x] Improved Gifinder's mobile view
+- [x] Added more comments to code
+- [x] Moved weekly log to wiki
+- [x] Made Gifinder a favicon
+- [x] Added license file
+- [x] Made [actor diagram](link)
+- [x] Made [interaction diagram](link)
+- [x] Updated readme
+- [x] Looked in to [map/filter/reduce](link)
+
+<br/>
+
 ## Week 3 - Wrapping up 🎁
 
 _Goal: Manipulate data. Reflect on end result._
