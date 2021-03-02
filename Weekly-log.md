@@ -1,0 +1,90 @@
+Below you can find my constantly updated weekly log
+
+
+# Weekly log
+
+## Week 3 - Wrapping up 🎁
+
+_Goal: Manipulate data. Reflect on end result._
+
+This weeks [Excercises](https://github.com/cmda-minor-web/web-app-from-scratch-2021/blob/master/course/week-3.md) & [Slides](https://docs.google.com/presentation/d/1yZi-ODpENKHMr0-kpKmnCI6dGSgXS9oeLxMXCJnieic/edit?usp=sharing)
+
+### How it went
+
+#### Monday, February 15th
+
+- [x] Added extra comments to my code for clarity
+- [x] Now rendering gifs in images again instead of iframes
+- [x] Emptied my HTML, now all rendered with JavaScript ✔️
+
+<br/>
+
+#### Tuesday, February 16th
+
+- [x] Made a detail page
+- [x] Got routie to work! 🔥
+- [x] Added a little content to my detail page
+
+<br/>
+
+## Week 2 - Design and Refactor 🛠
+
+_Goal: Design the web app. Add routes and states. Split code into modules. Rendering detail page._
+
+This weeks [Excercises](https://github.com/cmda-minor-web/web-app-from-scratch-2021/blob/master/course/week-2.md) & [Slides](https://docs.google.com/presentation/d/1ycANqFk9LtrZCBJF2TyQ1c_bejjEctSlb-52xbK_P1g/edit?usp=sharing)
+
+### How it went
+
+#### Monday, February 8th
+
+Had a bit of a rough day, it all felt like a lot to still do and didn't really know where to start. So decided to take it easy!
+
+- [x] Split some of my code up & got rid of 'waterfalls'
+- [x] _Tried_ making the [first version of my Actor Diagram](https://github.com/lisaoude/web-app-from-scratch-2021/blob/master/images/v1_actordiagram.png)
+
+<br/>
+
+#### Tuesday, February 9th
+
+- [x] Had a JavaScript Fundamentals meeting (see annotations at bottom of readme).
+- [x] Tried splitting code up, but broke it 😃👍✔️
+
+<br/>
+
+#### Thursday, February 11th
+
+- [x] Had another try at fixing my code. I was able to load in some gifs, but didn't get it to work again with input from my users.
+- [x] Was able to show trending gifs on load 🔥
+
+<br/>
+
+#### Friday, February 12th
+
+- [x] 🔥**Finally**🔥 fixed my code so it works in modules, shows trending gifs on load _and_ shows gifs based on the input of my users.
+
+<br/>
+
+## Week 1 - Hello API 🐒
+
+_Goal: Retrieve data from an API and render it in an overview page._
+
+This weeks [Excercises](https://github.com/cmda-minor-web/web-app-from-scratch-2021/blob/master/course/week-1.md) & [Slides](https://docs.google.com/presentation/d/1hXfgIhBzJ2QXDmpKpMcx7G-a9R_fVrcPdeOyM3G0I00/edit?usp=sharing)
+
+### How it went
+
+#### Monday, February 1st
+
+- [x] Introduction to the course
+- [x] Put personal data into the Tribe API
+- [x] Made my [business card](https://lisaoude.github.io/kickoff-2021/)
+
+<br/>
+
+#### Tuesday, February 2nd
+
+- [x] Wrote basic HTML form ym app
+- [x] Retrieved data from my chosen [API](https://developers.giphy.com/docs/api/)
+- [x] Added basic CSS styling
+- [x] Made it possible to let the user search for specific gifs
+
+<br/>
