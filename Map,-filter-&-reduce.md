@@ -1,5 +1,3 @@
-I have decided to explain how map, filter & reduce can be used instead of implementing them in to my own code. I'm a JavaScript beginner and I'm so glad I got everything to work and 90% of it works the way I'd like it to work. To implement these methods in to my own code would've made it much hard and more confusing for me to write my code. To make sure I could just focus on writing actually working & clean code, I decided not to implement these three methods right away, and see if I wanted to add them later on. I have done my research and with help of my notes I should be able to implment them in to my code that I write in the future.
-
 ## Map()
 Map() creates a new array. You could, for example, use map() after fetching your data to only send the data you're actually going to use.
 
